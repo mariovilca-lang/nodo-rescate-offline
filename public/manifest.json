@@ -1,0 +1,11 @@
+{
+  "name": "Nodo Rescate Offline",
+  "short_name": "NodoRescate",
+  "start_url": "/",
+  "display": "standalone",
+  "background_color": "#ffffff",
+  "theme_color": "#2b6cb0",
+  "icons": [
+    { "src": "/public/icons/icon-192.png", "sizes": "192x192", "type": "image/png" }
+  ]
+}
